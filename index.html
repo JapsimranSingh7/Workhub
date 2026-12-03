@@ -1,0 +1,118 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#050b1c">
+  <title>WORKHUB | AI Image Enhancer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+  <a class="logo" href="#">✦ WORKHUB</a>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#features">Features</a>
+    <a href="#enhancer">Enhancer</a>
+  </nav>
+
+  <div class="auth">
+    <button class="login" id="loginBtn">Login</button>
+    <button class="signup" id="signupBtn">Sign Up</button>
+  </div>
+</header>
+
+<main id="home">
+
+<section class="hero">
+  <div class="intro">
+    <span class="tag">✦ SMART IMAGE ENHANCEMENT</span>
+    <h1>AI Image<br><span>Enhancer.</span></h1>
+    <p>Transform blurry images into clearer,
+       higher-resolution pictures with WORKHUB.</p>
+
+    <div class="benefits" id="features">
+      <p>⚡ Easy image processing</p>
+      <p>💎 Multiple resolution options</p>
+      <p>🔒 Your images stay private</p>
+    </div>
+  </div>
+
+  <div class="workspace" id="enhancer">
+
+    <div class="upload-box" id="dropZone">
+      <div class="upload-icon">⇧</div>
+      <h2>Drag & Drop Your Image</h2>
+      <p>or choose an image from your device</p>
+
+      <label for="imageInput" class="choose-btn">
+        Choose Image
+      </label>
+
+      <input type="file" id="imageInput"
+        accept="image/png,image/jpeg,image/webp">
+
+      <small>JPG, PNG, WEBP • Maximum 10 MB</small>
+    </div>
+
+    <div class="selected-file" id="fileInfo">
+      No image selected
+    </div>
+
+    <div class="settings">
+      <h3>Select Output Quality</h3>
+
+      <div class="quality-options">
+        <button data-quality="720" class="quality">720p</button>
+        <button data-quality="1080" class="quality active">HD</button>
+        <button data-quality="1440" class="quality">2K</button>
+        <button data-quality="2160" class="quality">4K</button>
+      </div>
+
+      <p class="resolution" id="resolution">
+        Output: 1920 × 1080
+      </p>
+    </div>
+
+    <button class="convert-btn" id="convertBtn" disabled>
+      ✦ Convert Image
+    </button>
+
+    <div class="result" id="result">
+      <h2>Your Image Preview</h2>
+
+      <div class="preview-grid">
+        <div>
+          <span>Original Image</span>
+          <img id="originalPreview" alt="Original image">
+        </div>
+
+        <div>
+          <span>Enhanced Preview</span>
+          <img id="enhancedPreview" alt="Processed preview">
+        </div>
+      </div>
+
+      <p id="pixelValue">Pixel Value: —</p>
+
+      <button class="download-btn" id="downloadBtn">
+        ↓ Download Image
+      </button>
+    </div>
+
+    <p class="message" id="message"></p>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <p>© 2026 WORKHUB. All rights reserved.</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
